@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Promplor — Busca u Ofrece Trabajo/Servicios</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body{margin:0;font-family:Inter,system-ui,sans-serif;background:linear-gradient(135deg,#0f172a,#1f2937);color:#e5e7eb}
+    header{padding:20px;text-align:center;background:#111827;position:sticky;top:0;z-index:20}
+    .logo{width:60px;height:60px;border-radius:50%;background:#fff url('https://upload.wikimedia.org/wikipedia/commons/2/25/Cat_silhouette.svg') center/60% no-repeat;margin:auto;box-shadow:0 0 20px rgba(255,255,255,.6)}
+    h1{margin:10px 0;font-size:2rem;font-weight:800}
+    .hero{display:flex;flex-direction:column;align-items:center;justify-content:center;height:70vh;text-align:center;padding:20px}
+    .hero h2{font-size:2.2rem;margin-bottom:12px}
+    .hero p{max-width:600px;margin:auto;font-size:1.1rem;color:#cbd5e1}
+    .btn{cursor:pointer;padding:12px 20px;margin:10px;border:none;border-radius:16px;font-weight:700;transition:.2s;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+    .btn-primary{background:linear-gradient(135deg,#22d3ee,#a78bfa);color:#0b1020}
+    .btn-ghost{background:transparent;border:1px dashed rgba(148,163,184,.35);color:#e5e7eb}
+    section{padding:40px 20px;max-width:900px;margin:auto}
+    .card{background:#111827;border:1px solid rgba(148,163,184,.2);border-radius:16px;padding:20px;margin-bottom:20px}
+    input,select,textarea{width:100%;padding:10px;margin-bottom:12px;border-radius:10px;border:1px solid rgba(148,163,184,.3);background:#0b1020;color:#fff}
+    .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+    footer{padding:20px;text-align:center;color:#94a3b8;border-top:1px solid rgba(148,163,184,.2)}
+    .modal{position:fixed;inset:0;background:rgba(2,6,23,.8);display:none;align-items:center;justify-content:center;padding:16px}
+    .modal.show{display:flex}
+    .modal .content{background:#111827;border-radius:20px;padding:20px;max-width:500px;width:100%;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo"></div>
+    <h1>Promplor</h1>
+  </header>
+
+  <section class="hero">
+    <h2>Encuentra y promociona trabajo o servicios</h2>
+    <p>Promplor es tu plataforma para conectar oportunidades de empleo y servicios como mecánicos, electricistas, diseñadores y mucho más. Regístrate gratis y empieza a publicar o buscar.</p>
+    <div>
+      <button class="btn btn-primary" id="btnRegistro">👤 Registrarme</button>
+      <button class="btn btn-ghost" id="btnBuscar">🔎 Buscar trabajos/servicios</button>
+    </div>
+  </section>
+
+  <section id="registro" class="card" style="display:none">
+    <h3>Registro</h3>
+    <form id="formRegistro">
+      <label>Nombre</label><!DOCTYPE html>
+      <html lang="es">
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Promplor — Busca u Ofrece Trabajo/Servicios</title>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+        <style>
+          body{margin:0;font-family:Inter,system-ui,sans-serif;background:linear-gradient(135deg,#0f172a,#1f2937);color:#e5e7eb}
+          header{padding:20px;text-align:center;background:#111827;position:sticky;top:0;z-index:20}
+          .logo{width:60px;height:60px;border-radius:50%;background:#fff url('https://upload.wikimedia.org/wikipedia/commons/2/25/Cat_silhouette.svg') center/60% no-repeat;margin:auto;box-shadow:0 0 20px rgba(255,255,255,.6)}
+          h1{margin:10px 0;font-size:2rem;font-weight:800}
+          .hero{display:flex;flex-direction:column;align-items:center;justify-content:center;height:70vh;text-align:center;padding:20px}
+          .hero h2{font-size:2.2rem;margin-bottom:12px}
+          .hero p{max-width:600px;margin:auto;font-size:1.1rem;color:#cbd5e1}
+          .btn{cursor:pointer;padding:12px 20px;margin:10px;border:none;border-radius:16px;font-weight:700;transition:.2s;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+          .btn-primary{background:linear-gradient(135deg,#22d3ee,#a78bfa);color:#0b1020}
+          .btn-ghost{background:transparent;border:1px dashed rgba(148,163,184,.35);color:#e5e7eb}
+          section{padding:40px 20px;max-width:900px;margin:auto}
+          .card{background:#111827;border:1px solid rgba(148,163,184,.2);border-radius:16px;padding:20px;margin-bottom:20px}
+          input,select,textarea{width:100%;padding:10px;margin-bottom:12px;border-radius:10px;border:1px solid rgba(148,163,184,.3);background:#0b1020;color:#fff}
+          .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+          footer{padding:20px;text-align:center;color:#94a3b8;border-top:1px solid rgba(148,163,184,.2)}
+          .modal{position:fixed;inset:0;background:rgba(2,6,23,.8);display:none;align-items:center;justify-content:center;padding:16px}
+          .modal.show{display:flex}
+          .modal .content{background:#111827;border-radius:20px;padding:20px;max-width:500px;width:100%;}
+        </style>
+      </head>
+      <body>
+        <header>
+          <div class="logo"></div>
+          <h1>Promplor</h1>
+        </header>
+      
+        <section class="hero">
+          <h2>Encuentra y promociona trabajo o servicios</h2>
+          <p>Promplor es tu plataforma para conectar oportunidades de empleo y servicios como mecánicos, electricistas, diseñadores y mucho más. Regístrate gratis y empieza a publicar o buscar.</p>
+          <div>
+            <button class="btn btn-primary" id="btnRegistro">👤 Registrarme</button>
+            <button class="btn btn-ghost" id="btnBuscar">🔎 Buscar trabajos/servicios</button>
+          </div>
+        </section>
+      
+        <section id="registro" class="card" style="display:none">
+          <h3>Registro</h3>
+          <form id="formRegistro">
+            <label>Nombre</label>
+            <input id="regNombre" required>
+            <label>Email (Gmail)</label>
+            <input id="regEmail" type="email" required>
+            <label>Descripción y capacidades</label>
+            <textarea id="regDesc" required></textarea>
+            <button type="submit" class="btn btn-primary">Registrar</button>
+          </form>
+        </section>
+      
+        <section id="publicar" class="card" style="display:none">
+          <h3>Publicar trabajo o servicio</h3>
+          <form id="formPublicar">
+            <input id="pubTitulo" placeholder="Título" required>
+            <select id="pubCategoria" required>
+              <option value="Trabajo">Trabajo</option>
+              <option value="Servicio">Servicio</option>
+            </select>
+            <textarea id="pubDescripcion" placeholder="Descripción" required></textarea>
+            <input id="pubContacto" placeholder="Contacto" required>
+            <button type="submit" class="btn btn-primary">Publicar</button>
+          </form>
+        </section>
+      
+        <section id="buscar" class="card" style="display:none">
+          <h3>Buscar publicaciones</h3>
+          <div id="listado" class="cards"></div>
+        </section>
+      
+        <div class="modal" id="modalContacto">
+          <div class="content">
+            <h3>Contacto</h3>
+            <p id="mcBody"></p>
+            <button class="btn btn-ghost" id="mcCerrar">Cerrar</button>
+          </div>
+        </div>
+      
+        <footer>
+          © <span id="year"></span> Promplor
+        </footer>
+      
+        <script>
+          const state = { posts: [] };
+      
+          document.getElementById('btnRegistro').onclick=()=>{
+            document.getElementById('registro').style.display='block';
+            document.getElementById('publicar').style.display='block';
+          }
+          document.getElementById('btnBuscar').onclick=()=>{
+            document.getElementById('buscar').style.display='block';
+            renderListado();
+          }
+      
+          document.getElementById('formRegistro').addEventListener('submit',e=>{
+            e.preventDefault();
+            alert('Usuario registrado con éxito');
+            e.target.reset();
+          });
+      
+          document.getElementById('formPublicar').addEventListener('submit',e=>{
+            e.preventDefault();
+            const titulo=document.getElementById('pubTitulo').value;
+            const categoria=document.getElementById('pubCategoria').value;
+            const descripcion=document.getElementById('pubDescripcion').value;
+            const contacto=document.getElementById('pubContacto').value;
+            state.posts.push({titulo,categoria,descripcion,contacto});
+            renderListado();
+            e.target.reset();
+            alert('Publicación agregada');
+          });
+      
+          function renderListado(){
+            const cont=document.getElementById('listado');
+            cont.innerHTML= state.posts.length? state.posts.map((p,i)=>`
+              <div class='card'>
+                <h4>${p.titulo} (${p.categoria})</h4>
+                <p>${p.descripcion}</p>
+                <button class='btn btn-primary' data-i='${i}'>Me interesa</button>
+              </div>`).join(''):'<p>No hay publicaciones aún</p>';
+          }
+      
+          document.addEventListener('click',e=>{
+            if(e.target.dataset.i){
+              const post=state.posts[e.target.dataset.i];
+              document.getElementById('mcBody').textContent=`Contacto: ${post.contacto}`;
+              document.getElementById('modalContacto').classList.add('show');
+            }
+          });
+          document.getElementById('mcCerrar').onclick=()=>{
+            document.getElementById('modalContacto').classList.remove('show');
+          }
+      
+          document.getElementById('year').textContent=new Date().getFullYear();
+        </script>
+      </body>
+      </html>
+      
+      <input id="regNombre" required>
+      <label>Email (Gmail)</label>
+      <input id="regEmail" type="email" required>
+      <label>Descripción y capacidades</label>
+      <textarea id="regDesc" required></textarea>
+      <button type="submit" class="btn btn-primary">Registrar</button>
+    </form>
+  </section>
+
+  <section id="publicar" class="card" style="display:none">
+    <h3>Publicar trabajo o servicio</h3>
+    <form id="formPublicar">
+      <input id="pubTitulo" placeholder="Título" required>
+      <select id="pubCategoria" required>
+        <option value="Trabajo">Trabajo</option>
+        <option value="Servicio">Servicio</option>
+      </select>
+      <textarea id="pubDescripcion" placeholder="Descripción" required></textarea>
+      <input id="pubContacto" placeholder="Contacto" required>
+      <button type="submit" class="btn btn-primary">Publicar</button>
+    </form>
+  </section>
+
+  <section id="buscar" class="card" style="display:none">
+    <h3>Buscar publicaciones</h3>
+    <div id="listado" class="cards"></div>
+  </section>
+
+  <div class="modal" id="modalContacto">
+    <div class="content">
+      <h3>Contacto</h3>
+      <p id="mcBody"></p>
+      <button class="btn btn-ghost" id="mcCerrar">Cerrar</button>
+    </div>
+  </div>
+
+  <footer>
+    © <span id="year"></span> Promplor
+  </footer>
+
+  <script>
+    const state = { posts: [] };
+
+    document.getElementById('btnRegistro').onclick=()=>{
+      document.getElementById('registro').style.display='block';
+      document.getElementById('publicar').style.display='block';
+    }
+    document.getElementById('btnBuscar').onclick=()=>{
+      document.getElementById('buscar').style.display='block';
+      renderListado();
+    }
+
+    document.getElementById('formRegistro').addEventListener('submit',e=>{
+      e.preventDefault();
+      alert('Usuario registrado con éxito');
+      e.target.reset();
+    });
+
+    document.getElementById('formPublicar').addEventListener('submit',e=>{
+      e.preventDefault();
+      const titulo=document.getElementById('pubTitulo').value;
+      const categoria=document.getElementById('pubCategoria').value;
+      const descripcion=document.getElementById('pubDescripcion').value;
+      const contacto=document.getElementById('pubContacto').value;
+      state.posts.push({titulo,categoria,descripcion,contacto});
+      renderListado();
+      e.target.reset();
+      alert('Publicación agregada');
+    });
+
+    function renderListado(){
+      const cont=document.getElementById('listado');
+      cont.innerHTML= state.posts.length? state.posts.map((p,i)=>`
+        <div class='card'>
+          <h4>${p.titulo} (${p.categoria})</h4>
+          <p>${p.descripcion}</p>
+          <button class='btn btn-primary' data-i='${i}'>Me interesa</button>
+        </div>`).join(''):'<p>No hay publicaciones aún</p>';
+    }
+
+    document.addEventListener('click',e=>{
+      if(e.target.dataset.i){
+        const post=state.posts[e.target.dataset.i];
+        document.getElementById('mcBody').textContent=`Contacto: ${post.contacto}`;
+        document.getElementById('modalContacto').classList.add('show');
+      }
+    });
+    document.getElementById('mcCerrar').onclick=()=>{
+      document.getElementById('modalContacto').classList.remove('show');
+    }
+
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
